@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+.venv_mnist/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large dataset files
+/mnist_train.csv
+/mnist_test.csv
+/mnist.npz
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env

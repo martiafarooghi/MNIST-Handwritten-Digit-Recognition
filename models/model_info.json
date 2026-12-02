@@ -1,0 +1,7 @@
+{
+    "model_name": "CNN (Optimized)",
+    "model_type": "CNN",
+    "model_path": "models/final_model.keras",
+    "validation_accuracy": 99.15,
+    "test_accuracy": 99.29
+}
